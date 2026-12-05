@@ -2,7 +2,7 @@
 <p align="center"><b>Someone in Santa's workshop is sabotaging Christmas.</b><br>A live party game for your group chat. Wrap gifts, spot the saboteur, vote them out.</p>
 <p align="center">Free. No accounts. Nothing to install. Built on <b>Netlify Server</b> for Netlify Unwrapped.</p>
 
-<p align="center"><a href="https://YOUR-SITE.netlify.app"><b>Play it</b></a> · <a href="https://youtu.be/YOUR-VIDEO-ID">Watch the demo</a></p>
+<p align="center"><a href="https://naughty-elf.netlify.app/"><b>Play it</b></a> · <a href="https://youtu.be/YOUR-VIDEO-ID">Watch the demo</a></p>
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="22%" alt="Home">
