@@ -1,0 +1,12 @@
+{
+  "name": "naughty-elf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A live social-deduction game for a group chat: someone in Santa's workshop is sabotaging Christmas. Built on Netlify Server.",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "test": "node test/simulate.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

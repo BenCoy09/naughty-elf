@@ -1,0 +1,15 @@
+[build]
+  publish = "public"
+
+# Invite links look like /r/ABCDE. Serve the app shell for them;
+# everything under /api/ is handled by the Netlify Server entry
+# at netlify/server/index.mjs.
+[[redirects]]
+  from = "/r/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/tv/*"
+  to = "/index.html"
+  status = 200
